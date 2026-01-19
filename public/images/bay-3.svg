@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500">
+  <rect width="800" height="500" fill="#e7f5f2" />
+  <rect x="40" y="40" width="720" height="420" fill="#ffffff" stroke="#b3d8d2" />
+  <text x="60" y="90" font-family="Arial" font-size="28" fill="#2f7d73">Bayline</text>
+  <text x="60" y="130" font-family="Arial" font-size="18" fill="#6c7280">Primary bedroom</text>
+</svg>

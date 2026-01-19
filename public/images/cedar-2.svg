@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500">
+  <rect width="800" height="500" fill="#e6efe9" />
+  <rect x="40" y="40" width="720" height="420" fill="#ffffff" stroke="#b8d1c5" />
+  <text x="60" y="90" font-family="Arial" font-size="28" fill="#3c6f56">Cedar</text>
+  <text x="60" y="130" font-family="Arial" font-size="18" fill="#6c7280">Office nook</text>
+</svg>
