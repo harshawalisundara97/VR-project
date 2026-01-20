@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600">
+  <rect width="900" height="600" fill="#f7f7fb" />
+  <rect x="40" y="40" width="820" height="520" fill="#ffffff" stroke="#d0d5e5" stroke-width="2" />
+  <rect x="80" y="80" width="360" height="200" fill="#e8eefc" stroke="#b8c6f0" />
+  <rect x="460" y="80" width="320" height="160" fill="#f2e8d8" stroke="#e1cdb0" />
+  <rect x="80" y="300" width="300" height="220" fill="#e9f5ee" stroke="#b9d9c5" />
+  <rect x="400" y="260" width="380" height="260" fill="#f5edf6" stroke="#dec2e3" />
+  <text x="80" y="65" font-family="Arial" font-size="22" fill="#2b56d6">Floor Plan A</text>
+</svg>
